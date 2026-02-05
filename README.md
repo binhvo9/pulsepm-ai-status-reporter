@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PulsePM – AI Smart Status Reporter
 
-## Getting Started
+PulsePM is a lightweight AI-powered tool that turns messy project notes into clear, executive-ready status updates.
 
-First, run the development server:
+## What it does
+- Converts raw notes into structured:
+  - Progress
+  - Risks
+  - Next Steps
+- Enforces consistent reporting format
+- Allows one-click export to Email, Slack, and Jira
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Why it matters
+Project managers often spend unnecessary time rewriting updates for different stakeholders.  
+PulsePM automates this with clarity, consistency, and speed.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
+- Next.js (App Router)
+- TypeScript
+- OpenAI API
+- Tailwind CSS
+- shadcn/ui
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Demo Flow
+1. Paste rough project notes
+2. Receive executive-ready status
+3. Copy formatted output for Email / Slack / Jira
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Screenshots
+![PulsePM Screenshot](./public/screenshot.png)
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Notes
+- Portfolio prototype
+- No user data stored
+- Focused on PM productivity and reporting quality
